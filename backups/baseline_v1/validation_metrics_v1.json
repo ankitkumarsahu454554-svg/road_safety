@@ -1,0 +1,42 @@
+{
+  "measured_at": "2026-12-25",
+  "yolox_nano_fps": 11.3,
+  "yolox_tiny_fps": 7.9,
+  "pytest": {
+    "passed": 19,
+    "total": 19,
+    "runtime_s": 6.32
+  },
+  "real_sample": {
+    "dataset": "visaitech/vehicle-mixed-traffic-detection (CC BY 4.0)",
+    "clip": "clip_001.mp4",
+    "sampled_frames": 147,
+    "effective_fps": 6.8,
+    "processing_time_s": 21.62,
+    "camera_motion_flagged": false,
+    "camera_motion_median_px": 0.54,
+    "unique_pedestrians": 39,
+    "unique_vehicles": 20,
+    "class_counts": {
+      "truck": 5,
+      "pedestrian": 39,
+      "car": 8,
+      "bicycle": 5,
+      "motorcycle": 2
+    },
+    "conflicts": 79,
+    "high": 51,
+    "medium": 28,
+    "low": 0,
+    "events_per_min": 323.5
+  },
+  "synthetic_gt": {
+    "expected_conflicts": 2,
+    "detected_conflicts": 4,
+    "unique_pedestrians": 2,
+    "unique_vehicles": 2,
+    "false_positives": 2,
+    "precision": 0.5,
+    "recall": 1.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "filename": "visaitech_clip_001_dashcam_ccby4.mp4",
+  "path": "C:\\Users\\Ankit\\Desktop\\New folder (2)\\Road safety\\CrossingRisk-AI\\assets\\sample_videos\\visaitech_clip_001_dashcam_ccby4.mp4",
+  "browser_preview_path": "C:\\Users\\Ankit\\Desktop\\New folder (2)\\Road safety\\CrossingRisk-AI\\storage\\demo\\original_preview.mp4",
+  "browser_preview_codec": "h264/yuv420p (faststart)",
+  "sha256": "2772093f60a460e6a3c80d86e9e72467737d276ee02de46ed74fc6242bf15c93",
+  "width": 640,
+  "height": 480,
+  "fps": 20.0,
+  "frame_count": 293,
+  "duration_s": 14.65,
+  "file_size_mb": 7.32,
+  "provenance": "public_sample_dashcam",
+  "attribution": "Visaitech Mixed-Traffic Vehicle Detection Dataset v0.1 (visaitech/vehicle-mixed-traffic-detection, CC BY 4.0). Anonymized South Asian roadside/dashcam clip (stationary/slow under flyover beside vendor carts). NOT fixed village-crossing CCTV and NOT ground-truthed for near-misses."
+}

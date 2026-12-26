@@ -1,0 +1,25 @@
+# CrossingRisk AI — Core CPU-Friendly Dependencies
+# No Ultralytics AGPL-3.0 dependency; Apache-2.0 / MIT / BSD licensed stack.
+
+opencv-python>=4.9.0,<4.13
+numpy>=1.26.0
+pandas>=2.1.0
+scipy>=1.11.0
+scikit-learn>=1.4.0
+streamlit>=1.36.0
+plotly>=5.20.0
+matplotlib>=3.8.0
+pillow>=10.2.0
+reportlab>=4.1.0
+python-pptx>=0.6.23
+requests>=2.31.0
+imageio-ffmpeg>=0.5.1
+pytest>=8.0.0
+
+# Optional fallback detector (BSD-3-Clause) — already installed on typical ML laptops
+# torch>=2.2.0
+# torchvision>=0.17.0
+
+# Optional GIS dependencies (interactive SVG/Plotly map works without them)
+# folium>=0.16.0
+# geopandas>=0.14.0

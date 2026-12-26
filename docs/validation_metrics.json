@@ -1,0 +1,843 @@
+{
+  "schema_version": "2.0",
+  "measured_at_utc": "2026-12-25T02:19:40+00:00",
+  "baseline_v1_preserved": {
+    "measured_at": "2026-12-25",
+    "yolox_nano_fps": 11.3,
+    "yolox_tiny_fps": 7.9,
+    "pytest": {
+      "passed": 19,
+      "total": 19,
+      "runtime_s": 6.32
+    },
+    "real_sample": {
+      "dataset": "visaitech/vehicle-mixed-traffic-detection (CC BY 4.0)",
+      "clip": "clip_001.mp4",
+      "sampled_frames": 147,
+      "effective_fps": 6.8,
+      "processing_time_s": 21.62,
+      "camera_motion_flagged": false,
+      "camera_motion_median_px": 0.54,
+      "unique_pedestrians": 39,
+      "unique_vehicles": 20,
+      "class_counts": {
+        "truck": 5,
+        "pedestrian": 39,
+        "car": 8,
+        "bicycle": 5,
+        "motorcycle": 2
+      },
+      "conflicts": 79,
+      "high": 51,
+      "medium": 28,
+      "low": 0,
+      "events_per_min": 323.5
+    },
+    "synthetic_gt": {
+      "expected_conflicts": 2,
+      "detected_conflicts": 4,
+      "unique_pedestrians": 2,
+      "unique_vehicles": 2,
+      "false_positives": 2,
+      "precision": 0.5,
+      "recall": 1.0
+    }
+  },
+  "hardware": {
+    "cpu": "AMD Ryzen 5 7530U (6C/12T)",
+    "ram_gb": 7.7,
+    "gpu": "Integrated AMD Radeon Graphics (CPU inference only)",
+    "peak_python_traced_mb_real_run": 8.22
+  },
+  "yolox_nano_fps": 11.0,
+  "yolox_tiny_fps": 6.7,
+  "track_a_synthetic_controlled": {
+    "disclaimer": "Synthetic deterministic trajectories validate engine math, motion filtering, tracking & merging \u2014 NOT real-world accuracy.",
+    "expanded_18_bytetrack": {
+      "track": "Track A \u2014 Controlled Synthetic Ground-Truth Benchmark (NOT real-world accuracy)",
+      "tracker": "bytetrack",
+      "scenario_count": 18,
+      "matching_tolerance_s": "1.6\u20131.9 s around event [start, end] window",
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "total_runtime_ms": 1308.5,
+      "per_scenario": [
+        {
+          "scenario": "P1_ped_crossing_motorcycle",
+          "category": "positive",
+          "fps": 8.0,
+          "expected": 1,
+          "detected": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 30,
+          "runtime_ms": 74.5,
+          "events_summary": [
+            {
+              "window": "1.5-3.9s",
+              "pair": "pedestrian-motorcycle",
+              "score": 76.5,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": null
+            }
+          ]
+        },
+        {
+          "scenario": "P2_ped_crossing_car",
+          "category": "positive",
+          "fps": 8.0,
+          "expected": 1,
+          "detected": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 37,
+          "runtime_ms": 80.54,
+          "events_summary": [
+            {
+              "window": "1.5-3.9s",
+              "pair": "pedestrian-car",
+              "score": 78.0,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": null
+            }
+          ]
+        },
+        {
+          "scenario": "P3_ped_crossing_bus",
+          "category": "positive",
+          "fps": 8.0,
+          "expected": 1,
+          "detected": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 37,
+          "runtime_ms": 77.67,
+          "events_summary": [
+            {
+              "window": "1.4-4.1s",
+              "pair": "pedestrian-bus",
+              "score": 80.0,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": 0.0
+            }
+          ]
+        },
+        {
+          "scenario": "P4_m2w_approaching_waiting_ped",
+          "category": "positive",
+          "fps": 8.0,
+          "expected": 1,
+          "detected": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 17,
+          "interactions": 31,
+          "runtime_ms": 83.93,
+          "events_summary": [
+            {
+              "window": "1.2-2.8s",
+              "pair": "pedestrian-motorcycle",
+              "score": 66.0,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": null
+            }
+          ]
+        },
+        {
+          "scenario": "P5_vehicle_braking_near_ped",
+          "category": "positive",
+          "fps": 8.0,
+          "expected": 1,
+          "detected": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 42,
+          "runtime_ms": 125.9,
+          "events_summary": [
+            {
+              "window": "0.8-4.8s",
+              "pair": "pedestrian-car",
+              "score": 88.0,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": null
+            }
+          ]
+        },
+        {
+          "scenario": "P6_short_pet_crossing",
+          "category": "positive",
+          "fps": 8.0,
+          "expected": 1,
+          "detected": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 25,
+          "runtime_ms": 56.67,
+          "events_summary": [
+            {
+              "window": "3.1-3.8s",
+              "pair": "pedestrian-motorcycle",
+              "score": 72.5,
+              "level": "high",
+              "ttc": null,
+              "pet": 0.0
+            }
+          ]
+        },
+        {
+          "scenario": "N1_ped_safe_beside_road",
+          "category": "negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 22,
+          "interactions": 22,
+          "runtime_ms": 33.15,
+          "events_summary": []
+        },
+        {
+          "scenario": "N2_stationary_vendor_passing_m2w",
+          "category": "negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 90,
+          "interactions": 90,
+          "runtime_ms": 66.38,
+          "events_summary": []
+        },
+        {
+          "scenario": "N3_parked_truck_passing_car",
+          "category": "negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 26,
+          "interactions": 26,
+          "runtime_ms": 52.42,
+          "events_summary": []
+        },
+        {
+          "scenario": "N4_parallel_vehicles_same_dir",
+          "category": "negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 40,
+          "runtime_ms": 114.47,
+          "events_summary": []
+        },
+        {
+          "scenario": "N5_opposite_noncrossing_pass",
+          "category": "negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 15,
+          "runtime_ms": 68.45,
+          "events_summary": []
+        },
+        {
+          "scenario": "N6_ped_walking_on_footpath",
+          "category": "negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 3,
+          "interactions": 17,
+          "runtime_ms": 51.65,
+          "events_summary": []
+        },
+        {
+          "scenario": "N7_separated_on_road_plane_cal",
+          "category": "negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 0,
+          "runtime_ms": 24.67,
+          "events_summary": []
+        },
+        {
+          "scenario": "N8_fragmented_stationary_vendor",
+          "category": "negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 23,
+          "interactions": 23,
+          "runtime_ms": 29.15,
+          "events_summary": []
+        },
+        {
+          "scenario": "S1_occluded_ped_crossing_m2w",
+          "category": "stress_positive",
+          "fps": 8.0,
+          "expected": 1,
+          "detected": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 28,
+          "runtime_ms": 60.82,
+          "events_summary": [
+            {
+              "window": "1.5-3.9s",
+              "pair": "pedestrian-motorcycle",
+              "score": 76.5,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": null
+            }
+          ]
+        },
+        {
+          "scenario": "S2_moving_camera_pan_stationary",
+          "category": "stress_negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 102,
+          "interactions": 102,
+          "runtime_ms": 69.18,
+          "events_summary": []
+        },
+        {
+          "scenario": "S3_low_fps_5hz_ped_car",
+          "category": "stress_positive",
+          "fps": 5.0,
+          "expected": 1,
+          "detected": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 21,
+          "runtime_ms": 45.68,
+          "events_summary": [
+            {
+              "window": "1.4-3.8s",
+              "pair": "pedestrian-car",
+              "score": 78.0,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": 0.0
+            }
+          ]
+        },
+        {
+          "scenario": "S4_multi_user_mixed_crossing",
+          "category": "stress_positive",
+          "fps": 8.0,
+          "expected": 2,
+          "detected": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 82,
+          "interactions": 142,
+          "runtime_ms": 191.39,
+          "events_summary": [
+            {
+              "window": "1.5-3.8s",
+              "pair": "pedestrian-motorcycle",
+              "score": 76.5,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": 0.0
+            },
+            {
+              "window": "5.8-8.1s",
+              "pair": "pedestrian-car",
+              "score": 78.0,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": null
+            }
+          ]
+        }
+      ]
+    },
+    "expanded_18_ocsort": {
+      "track": "Track A \u2014 Controlled Synthetic Ground-Truth Benchmark (NOT real-world accuracy)",
+      "tracker": "ocsort",
+      "scenario_count": 18,
+      "matching_tolerance_s": "1.6\u20131.9 s around event [start, end] window",
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "total_runtime_ms": 1285.5,
+      "per_scenario": [
+        {
+          "scenario": "P1_ped_crossing_motorcycle",
+          "category": "positive",
+          "fps": 8.0,
+          "expected": 1,
+          "detected": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 30,
+          "runtime_ms": 88.29,
+          "events_summary": [
+            {
+              "window": "1.5-3.9s",
+              "pair": "pedestrian-motorcycle",
+              "score": 76.5,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": null
+            }
+          ]
+        },
+        {
+          "scenario": "P2_ped_crossing_car",
+          "category": "positive",
+          "fps": 8.0,
+          "expected": 1,
+          "detected": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 37,
+          "runtime_ms": 97.77,
+          "events_summary": [
+            {
+              "window": "1.5-3.9s",
+              "pair": "pedestrian-car",
+              "score": 78.0,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": null
+            }
+          ]
+        },
+        {
+          "scenario": "P3_ped_crossing_bus",
+          "category": "positive",
+          "fps": 8.0,
+          "expected": 1,
+          "detected": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 37,
+          "runtime_ms": 83.3,
+          "events_summary": [
+            {
+              "window": "1.4-4.1s",
+              "pair": "pedestrian-bus",
+              "score": 80.0,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": 0.0
+            }
+          ]
+        },
+        {
+          "scenario": "P4_m2w_approaching_waiting_ped",
+          "category": "positive",
+          "fps": 8.0,
+          "expected": 1,
+          "detected": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 17,
+          "interactions": 31,
+          "runtime_ms": 49.87,
+          "events_summary": [
+            {
+              "window": "1.2-2.8s",
+              "pair": "pedestrian-motorcycle",
+              "score": 66.0,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": null
+            }
+          ]
+        },
+        {
+          "scenario": "P5_vehicle_braking_near_ped",
+          "category": "positive",
+          "fps": 8.0,
+          "expected": 1,
+          "detected": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 42,
+          "runtime_ms": 93.04,
+          "events_summary": [
+            {
+              "window": "0.8-4.8s",
+              "pair": "pedestrian-car",
+              "score": 88.0,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": null
+            }
+          ]
+        },
+        {
+          "scenario": "P6_short_pet_crossing",
+          "category": "positive",
+          "fps": 8.0,
+          "expected": 1,
+          "detected": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 25,
+          "runtime_ms": 60.04,
+          "events_summary": [
+            {
+              "window": "3.1-3.8s",
+              "pair": "pedestrian-motorcycle",
+              "score": 72.5,
+              "level": "high",
+              "ttc": null,
+              "pet": 0.0
+            }
+          ]
+        },
+        {
+          "scenario": "N1_ped_safe_beside_road",
+          "category": "negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 22,
+          "interactions": 22,
+          "runtime_ms": 37.82,
+          "events_summary": []
+        },
+        {
+          "scenario": "N2_stationary_vendor_passing_m2w",
+          "category": "negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 90,
+          "interactions": 90,
+          "runtime_ms": 75.81,
+          "events_summary": []
+        },
+        {
+          "scenario": "N3_parked_truck_passing_car",
+          "category": "negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 26,
+          "interactions": 26,
+          "runtime_ms": 40.42,
+          "events_summary": []
+        },
+        {
+          "scenario": "N4_parallel_vehicles_same_dir",
+          "category": "negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 40,
+          "runtime_ms": 77.71,
+          "events_summary": []
+        },
+        {
+          "scenario": "N5_opposite_noncrossing_pass",
+          "category": "negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 15,
+          "runtime_ms": 50.27,
+          "events_summary": []
+        },
+        {
+          "scenario": "N6_ped_walking_on_footpath",
+          "category": "negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 3,
+          "interactions": 17,
+          "runtime_ms": 47.88,
+          "events_summary": []
+        },
+        {
+          "scenario": "N7_separated_on_road_plane_cal",
+          "category": "negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 0,
+          "runtime_ms": 29.34,
+          "events_summary": []
+        },
+        {
+          "scenario": "N8_fragmented_stationary_vendor",
+          "category": "negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 23,
+          "interactions": 23,
+          "runtime_ms": 31.12,
+          "events_summary": []
+        },
+        {
+          "scenario": "S1_occluded_ped_crossing_m2w",
+          "category": "stress_positive",
+          "fps": 8.0,
+          "expected": 1,
+          "detected": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 28,
+          "runtime_ms": 65.03,
+          "events_summary": [
+            {
+              "window": "1.5-3.9s",
+              "pair": "pedestrian-motorcycle",
+              "score": 76.5,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": null
+            }
+          ]
+        },
+        {
+          "scenario": "S2_moving_camera_pan_stationary",
+          "category": "stress_negative",
+          "fps": 8.0,
+          "expected": 0,
+          "detected": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 102,
+          "interactions": 102,
+          "runtime_ms": 77.19,
+          "events_summary": []
+        },
+        {
+          "scenario": "S3_low_fps_5hz_ped_car",
+          "category": "stress_positive",
+          "fps": 5.0,
+          "expected": 1,
+          "detected": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 0,
+          "interactions": 21,
+          "runtime_ms": 46.72,
+          "events_summary": [
+            {
+              "window": "1.4-3.8s",
+              "pair": "pedestrian-car",
+              "score": 78.0,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": 0.0
+            }
+          ]
+        },
+        {
+          "scenario": "S4_multi_user_mixed_crossing",
+          "category": "stress_positive",
+          "fps": 8.0,
+          "expected": 2,
+          "detected": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "suppressed_stationary": 82,
+          "interactions": 142,
+          "runtime_ms": 232.34,
+          "events_summary": [
+            {
+              "window": "1.5-3.8s",
+              "pair": "pedestrian-motorcycle",
+              "score": 76.5,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": 0.0
+            },
+            {
+              "window": "5.8-8.1s",
+              "pair": "pedestrian-car",
+              "score": 78.0,
+              "level": "high",
+              "ttc": 0.05,
+              "pet": null
+            }
+          ]
+        }
+      ]
+    },
+    "legacy_2event_video_v2": {
+      "expected_planted": 2,
+      "detected_events": 3,
+      "unique_pedestrians": 2,
+      "unique_vehicles": 2,
+      "events": [
+        {
+          "window": "7.1-8.1s",
+          "interaction": "Car / Light Vehicle \u2194 Pedestrian",
+          "score": 78.0,
+          "level": "high"
+        },
+        {
+          "window": "1.6-4.0s",
+          "interaction": "Two-Wheeler / Cycle \u2194 Pedestrian",
+          "score": 76.5,
+          "level": "high"
+        },
+        {
+          "window": "5.2-5.2s",
+          "interaction": "Car / Light Vehicle \u2194 Two-Wheeler",
+          "score": 69.2,
+          "level": "high"
+        }
+      ]
+    }
+  },
+  "track_b_real_south_asian_sample": {
+    "dataset": "visaitech/vehicle-mixed-traffic-detection (CC BY 4.0)",
+    "clip": "visaitech_clip_001_dashcam_ccby4.mp4",
+    "provenance_note": "Anonymized public dashcam footage (stationary/slow under flyover beside vendor carts). NOT fixed village crossing CCTV.",
+    "v2_bytetrack": {
+      "analysis_id": "an_855bfb92a2",
+      "video_duration_s": 14.65,
+      "sampled_frames": 147,
+      "effective_fps": 6.61,
+      "processing_time_s": 22.23,
+      "camera_motion_flagged": false,
+      "camera_motion_median_px": 0.52,
+      "unique_pedestrians": 23,
+      "unique_vehicles": 11,
+      "class_counts": {
+        "pedestrian": 23,
+        "truck": 2,
+        "car": 4,
+        "bicycle": 2,
+        "motorcycle": 3
+      },
+      "total_interactions": 186,
+      "suppressed_stationary": 178,
+      "raw_candidate_triggers": 8,
+      "candidate_conflict_events": 5,
+      "events_per_min": 20.5,
+      "high": 4,
+      "medium": 1,
+      "low": 0,
+      "human_review_csv": "C:\\Users\\Ankit\\Desktop\\New folder (2)\\Road safety\\CrossingRisk-AI\\storage\\reports\\an_855bfb92a2_human_review.csv",
+      "real_world_precision": "unmeasured (awaiting independent human review)",
+      "real_world_recall": "unmeasured (awaiting independent human review)"
+    },
+    "v2_ocsort": {
+      "analysis_id": "an_e07bc1d64b",
+      "effective_fps": 6.76,
+      "unique_pedestrians": 18,
+      "unique_vehicles": 12,
+      "total_interactions": 229,
+      "suppressed_stationary": 221,
+      "raw_candidate_triggers": 7,
+      "candidate_conflict_events": 4,
+      "events_per_min": 16.4,
+      "high": 2,
+      "medium": 2,
+      "low": 0
+    }
+  }
+}

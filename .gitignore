@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+.streamlit/secrets.toml
+
+# Local runtime artifacts
+storage/original_videos/*
+storage/processed_videos/*
+storage/reports/*
+storage/event_snapshots/*
+storage/*.db
+storage/*.db-shm
+storage/*.db-wal
+!storage/original_videos/.gitkeep
+!storage/processed_videos/.gitkeep
+!storage/reports/.gitkeep
+!storage/event_snapshots/.gitkeep
+
+# Hackathon submission deliverables & bulky historical backups
+submission/
+backups/*.png
+backups/baseline_v1/*.pdf
+backups/baseline_v1/*.pptx
+backups/baseline_v1/*.zip
+backups/pre_v3_product/
+
+# Temporary packaging outputs
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,42 @@
+{
+  "schema_version": "3.0",
+  "analysis_id": "an_a16d81c513",
+  "input_filename": "visaitech_clip_001_dashcam_ccby4.mp4",
+  "input_sha256": "2772093f60a460e6a3c80d86e9e72467737d276ee02de46ed74fc6242bf15c93",
+  "input_provenance": "Visaitech Mixed-Traffic Vehicle Detection Dataset v0.1 (visaitech/vehicle-mixed-traffic-detection, CC BY 4.0). Anonymized South Asian roadside/dashcam clip (stationary/slow under flyover beside vendor carts). NOT fixed village-crossing CCTV and NOT ground-truthed for near-misses.",
+  "model_version": "YOLOX-ONNX (yolox_tiny.onnx)",
+  "weights_filename": "yolox_tiny.onnx",
+  "weights_sha256": "427cc366d34e27ff7a03e2899b5e3671425c262ea2291f88bb942bc1cc70b0f7",
+  "detection_config": {
+    "conf_threshold": 0.35,
+    "nms_mode": "class_agnostic_vehicle_with_rider_filter"
+  },
+  "tracking_config": {
+    "tracker": "bytetrack",
+    "min_hits": 2,
+    "class_compatibility_gated": true
+  },
+  "conflict_engine_config": {
+    "version": "v3.0",
+    "stationary_suppression": true,
+    "merge_window_s": 3.0,
+    "min_track_obs": 4,
+    "calibrated": false
+  },
+  "frame_sampling": {
+    "sample_fps": 8.0,
+    "max_frames": 300
+  },
+  "config_fingerprint": "7e0c7286a8e95f17e409462524e1bdfa5283ce2c3a15d957d7ad656b33c69a72",
+  "processed_at_utc": "2026-12-25T02:42:35+00:00",
+  "runtime_s": 23.02,
+  "effective_fps": 6.39,
+  "annotated_codec": "h264/yuv420p (faststart)",
+  "output_hashes": {
+    "annotated_demo.mp4": "5c5149cb39c66d28e35ab3e5e3df9d178065db0bb51932825805dcbaa6aa6d01",
+    "demo_events.csv": "e7cdccd14d34988b4ed1b8767bf404abae2bbc09ebddcfaa32ba6dcd5b569a6c",
+    "demo_events.json": "afed7369eb085fd6294e407ac5cf45c1c57081cb556904d97876c6b724210d8d",
+    "demo_summary.json": "351882c9911613b8af8b977956f37ffaab726624cd17856d29f7ae5d6196435c",
+    "original_video_reference.json": "7c252003718a6ce7c20b1aef8d6875dfcc1678098950eba397244c1c05b8138c"
+  }
+}
